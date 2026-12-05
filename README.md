@@ -18,5 +18,6 @@
 | Residual RF | 3.9440 | 5.5539 | 0.8509 |
 | Default MLP | 4.1944 | 5.6592 | 0.8452 |
 | Tuned MLP | 3.7106 | 4.9778 | 0.8802 |
+| Residual MLP | 3.5522 | 4.7947 | 0.8889 |
 | LSTM | Pending | Pending | Pending |
 
